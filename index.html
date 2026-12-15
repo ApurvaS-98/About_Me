@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apurva Singh Chauhan | About Me</title>
+  <meta name="description" content="About Apurva Singh Chauhan: resume, LinkedIn, GitHub, Tableau Public and Medium profiles.">
+  <style>
+    :root {
+      --bg: #2b1838;          /* dark purple page */
+      --text: #f4eaf6;        /* light text on purple */
+      --muted: #cdb6d8;
+      --card: #e6c3e0;        /* purple-leaning light pink cards */
+      --card-hover: #efd3ea;
+      --card-text: #2b1838;
+      --card-muted: #5e3d6e;
+      --border: #4a2d5c;
+      --accent: #f6dcf0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    main { width: 100%; max-width: 560px; }
+    .page-title {
+      text-align: center; margin: 0 0 1.5rem;
+      font-size: 1.1rem; font-weight: 600;
+      letter-spacing: .2em; text-transform: uppercase;
+      color: var(--accent);
+    }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      display: block; margin: 0 auto 1rem;
+      border: 1px solid var(--border);
+    }
+    h1 { text-align: center; font-size: 1.6rem; margin: 0 0 .25rem; }
+    .tagline { text-align: center; color: var(--muted); margin: 0 0 2rem; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+    a.link {
+      display: flex; align-items: center; gap: .9rem;
+      padding: .9rem 1.1rem;
+      background: var(--card);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      color: var(--card-text);
+      text-decoration: none;
+      transition: background .15s, border-color .15s, transform .15s;
+    }
+    a.link:hover, a.link:focus-visible { background: var(--card-hover); border-color: var(--accent); transform: translateY(-1px); }
+    a.link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    a.link svg { width: 24px; height: 24px; flex-shrink: 0; fill: currentColor; }
+    .label { font-weight: 600; }
+    .sub { display: block; font-size: .85rem; color: var(--card-muted); }
+    footer { text-align: center; color: var(--muted); font-size: .8rem; margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="page-title">About Me</p>
+    <img class="avatar" src="https://github.com/ApurvaS-98.png" alt="Profile photo of Apurva Singh Chauhan">
+    <h1>Apurva Singh Chauhan</h1>
+    <p class="tagline">
+      Data analyst who loves turning complex data into clear, meaningful stories.
+      I enjoy digging into challenging questions and finding the insights that help teams make better decisions.
+    </p>
+
+    <ul>
+      <li>
+        <a class="link" href="https://docs.google.com/document/d/1pbRMVQvuZSKAE8pKRAlUXuoFO0R2rTvA/edit" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15zm0 3h5v1.5H8V18z"/></svg>
+          <span><span class="label">Resume</span><span class="sub">Skills, education &amp; experience</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://www.linkedin.com/in/apurva13" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span><span class="label">LinkedIn</span><span class="sub">Experience &amp; background</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://github.com/ApurvaS-98" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+          <span><span class="label">GitHub</span><span class="sub">Code &amp; projects</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://public.tableau.com/app/profile/apurva.chauhan7087/vizzes" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.25 0v2.6H8.9v.9h2.35V6.1h.95V3.5h2.36v-.9H12.2V0zM5.6 3.7v3.4H2.5v1h3.1v3.4h1V8.1h3.1v-1H6.6V3.7zm11.8 0v3.4h-3.1v1h3.1v3.4h1V8.1h3.1v-1h-3.1V3.7zM11.2 8.3v3.4H7.6v1h3.6v3.4h1.6v-3.4h3.6v-1h-3.6V8.3zm-9.7 1.9v1.9H0v.9h1.5v1.9h.9v-1.9h1.5V12H2.4v-1.9zm19.6 0v1.9h-1.5v.9h1.5v1.9h.9v-1.9H24V12h-1.5v-1.9zM5.6 12.7v3.4H2.5v1h3.1v3.4h1v-3.4h3.1v-1H6.6v-3.4zm11.8 0v3.4h-3.1v1h3.1v3.4h1v-3.4h3.1v-1h-3.1v-3.4zm-6.15 4.3v2.6H8.9v.9h2.35V23h.95v-2.5h2.36v-.9H12.2V17z"/></svg>
+          <span><span class="label">Tableau Public</span><span class="sub">Dashboards &amp; visualizations</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://medium.com/@apurva.sc13" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+          <span><span class="label">Medium</span><span class="sub">Articles &amp; writing</span></span>
+        </a>
+      </li>
+    </ul>
+
+    <footer>© 2026 Apurva Singh Chauhan</footer>
+  </main>
+</body>
+</html>
